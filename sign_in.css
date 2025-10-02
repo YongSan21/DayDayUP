@@ -1,0 +1,60 @@
+.tooltip{
+	position: absolute;
+	top: 380px;
+	right: 25%;
+	background-color: #FFFFFF;
+	padding: 13px;
+	border-radius: 5px;
+	font-size: 16px;
+	z-index: 500;
+	border: 2px solid #D5D5D5;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+	font-family: 'Inter';
+}
+
+.form-container{
+	max-width: 450px;
+	background: #FFFFFF;
+	margin: 0 auto;
+	margin-top: -50px;
+	padding: 40px;
+	border: 1px solid #D5D5D5;
+	border-radius: 5px;
+	position: relative;
+	font-family: 'Inter';
+	font-size: 16px;
+}
+
+.form-group{
+	margin-bottom: 30px;
+}
+
+.form-group label{
+	display: block;
+	margin-bottom: 5px;
+}
+
+.form-group input, .form-group textarea{
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #D5D5D5;
+    border-radius: 4px;
+}
+
+.form-group textarea {resize: vertical;}
+
+.form-group button{
+    width: 100%;
+    padding: 10px;
+    background-color: #1E1E1E;
+    color: white;
+    border:none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form-group button:hover {
+	background-color: #FFFFFF;
+	color: #1E1E1E;
+	border: 1px solid #D5D5D5;
+}

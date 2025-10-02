@@ -1,0 +1,50 @@
+.partnerships-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 60px;
+    margin: 20px auto;
+    background-color: #FFFFFF;
+}
+
+.partners-image {
+	width: 600px;
+    height: auto;
+}
+
+.partnerships-content {
+    flex: 1;
+    font-family: 'Inter';
+    border: 1px solid #D5D5D5;
+	background-color: #FFFFFF;
+	margin: auto;
+	width: auto;
+    margin-left: 5%;
+    border-radius: 5px;
+}
+
+.partnerships-content h2 {
+	font-size: 20px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: 140%;
+    color: #1E1E1E;
+    line-height: 1.6;
+    color: #000;
+	letter-spacing: -0.4px;
+    text-align: left;
+    top: 95%;
+    margin: 0 15px;
+    padding: 10px 0;
+}
+
+.partnerships-content p {
+    font-size: 16px;
+    color: #535353;
+	font-style: normal;
+	line-height: 140%;
+	letter-spacing: -0.4px;
+    text-align: left;
+    padding: 10px 0;
+    margin: 0 15px;
+}
